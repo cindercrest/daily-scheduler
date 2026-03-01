@@ -11,9 +11,9 @@ schedule = [
     {"time": "8:30 PM", "task": "Build projects", "done": False},
 ]
 reminders =[
-    "You completely depend on others. That ends only if you build something today.",
-    "You would not want this environment for your entire life. Work is the only exit.",
-    "Do not go back to the days where you hate yourself when you look back.",
+    "DO something.",
+    "Hope is cope.Don't hope instead work.",
+    "You got no motion now at all gng.",
 ]
 def show_reminders():
     print("\n🔔 Reality Check:")
